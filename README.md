@@ -1,7 +1,7 @@
 <h1 align="center">Jeff</h1>
 
 <p align="center">
-  Jev-style decision models from open LLMs.
+  Jev-style decision models from open LLMs
 </p>
 
 <p align="center">
