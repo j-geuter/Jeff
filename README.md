@@ -1,4 +1,31 @@
-# Jeff: Jev-style decision models from open LLMs
+<h1 align="center">Jeff</h1>
+
+<p align="center">
+  Jev-style decision models from open LLMs.
+</p>
+
+<p align="center">
+  <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-blue">
+  <img alt="PyTorch 2.13" src="https://img.shields.io/badge/pytorch-2.13-orange">
+  <a href="LICENSE"><img alt="Apache-2.0 license" src="https://img.shields.io/badge/license-Apache--2.0-green"></a>
+  <a href="https://arxiv.org/abs/2610.17205"><img alt="arXiv 2610.17205" src="https://img.shields.io/badge/arXiv-2610.17205-b31b1b"></a>
+  <a href="https://huggingface.co/collections/jgeuter/jeff-11"><img alt="Models on Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20models-Jeff%201.1-yellow"></a>
+</p>
+
+<p align="center"><b>
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#run-without-docker">Run without Docker</a> ·
+  <a href="#run-with-docker">Run with Docker</a> ·
+  <a href="#python">Python</a> ·
+  <a href="#reasoning-jeff-11">Reasoning</a> ·
+  <a href="#requestresponse-format">Request format</a> ·
+  <a href="#training">Training</a> ·
+  <a href="#citation">Citation</a>
+</b></p>
+
+<p align="center">
+  <img src=".github/overview.svg" width="92%" alt="A Jev-style decision in one forward pass: the state, question and lettered options go through the LLM once, the decision head maps the last hidden state to one logit per option, and a softmax over the options gives the answer's probability">
+</p>
 
 Serving and training code for the **Jeff** decision models: a state, a typed question, and its
 options go in, and one forward pass returns a probability for each option. Jeff 1.1 models can also reason before
